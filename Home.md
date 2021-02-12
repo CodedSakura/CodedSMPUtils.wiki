@@ -12,8 +12,8 @@ Here you can find info on commands and configuration of the FabricSMPUtils mod.
   * [Teleportation]()
     * [/back]()
     * [TPA]()
-    * [PVP]()
-  * [Warps]()
+    * [Warps]()
+  * [PVP]()
   * [Homes]()
     * [Even deeper configuration]()
 
