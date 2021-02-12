@@ -12,10 +12,15 @@ Here you can find info on commands and configuration of the FabricSMPUtils mod.
   * [Teleportation]()
     * [/back]()
     * [TPA]()
+    * [RTP]()
+    * [Spawn]()
     * [Warps]()
+    * [Homes]()
+      * [Even deeper configuration]()
   * [PVP]()
-  * [Homes]()
-    * [Even deeper configuration]()
+  * [Bottle]()
+  * [AFK]()
+  * [Localization]()
 
 ## About
 The FabricSMPUtils mod provides a set of player utilities for survival multiplayer.
