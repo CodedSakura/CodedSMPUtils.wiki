@@ -1,8 +1,8 @@
 # Configuration
 The configuration file is auto-generated after first startup and is located in the config folder as `FabricSMPUtils.xml`.
 
-The file is an XML file, and it's easier to comprehend in a syntax highlighted text editor, such as [Sublime Text 3](),
-[VS Code]() or [Notepad++]().
+The file is an XML file, and it's easier to comprehend in a syntax highlighted text editor, such as [Sublime Text 3](https://www.sublimetext.com/3),
+[VS Code](https://code.visualstudio.com/) or [Notepad++](https://notepad-plus-plus.org/).
 
 To disable a module, just comment it out by surrounding it with `<!--` and `-->`.
 The aforementioned editors have shortcuts for doing that: `shift` + `/` on selected text in Sublime and VScode.
@@ -29,7 +29,7 @@ I.E. `<Tag <!-- comment -->>` is not allowed.
 * Integer - a whole number
 * Float - a decimal number
 * String - text
-* [Expressions]():
+* [Expressions](Expressions):
   * IntegerExpression - a math operation that returns an Integer
   * BooleanExpression - a math operation that results in a Boolean or a number (`0` - false, anything else - true)
 
@@ -42,59 +42,61 @@ These are just short descriptions of the tags, for more info click the tag name
 ### `FabricSMPUtils`
 This is the base tag, it has no properties
 
-### [`Locale`]()
+Child tags: [`Teleportation`](Teleportation), [`PVP`](PVP), [`Bottle`](Bottle), [`AFK`](AFK), [`NoMobGrief`](NoMobGrief)
+
+### [`Locale`](Localization)
 A Locale override tag, changes text sent to user
 
 Properties: `entry` - RString  
 Text Node - RString
 
-### [`Teleportation`]()
+### [`Teleportation`](Teleportation)
 Houses all teleportation related config  
 If all sub-tags disabled, it doesn't do anything
 
 Properties: `boss-bar` - String, `action-bar` - Boolean, `global-cooldown` - Boolean, `allow-back` - Boolean  
-Child tags: [`Locale[]`](), [`TPA`](), [`RTP`](), [`Spawn`](), [`Back`](), [`Homes`]()
+Child tags: [`Locale[]`](Localization), [`TPA`](TPA), [`RTP`](RTP), [`Spawn`](Spawn), [`Back`](Back), [`Homes`](Homes)
 
-### [`TPA`]()
+### [`TPA`](TPA)
 
 Properties: `timeout` - Integer, `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
 
-### [`RTP`](), [`Spawn`]()
+### [`RTP`](RTP), [`Spawn`]()Spawn
 Both structures have the same properties & possible child tags
 
 Properties: `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
 
-### [`Back`]()
+### [`Back`](Back)
 
 Properties: `cooldown` - Integer, `cost` - RBooleanExpression  
-Child tags: [`Locale[]`](), [`Experience`](), [`Item[]`]()
+Child tags: [`Locale[]`](Localization), [`Experience`](Requirement#experience), [`Item[]`](Requirement#item)
 
-### [`Homes`]()
-The most complex config entry, more info on stages [here]()
+### [`Homes`](Homes)
+The most complex config entry, more info on stages [here](Home-stages)
 
 Properties: `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
-Child tags: [`Locale[]`](), [`Stage[]`](), [`AutoStage[]`]()
+Child tags: [`Locale[]`](Localization), [`Stage[]`](Home-stages#stage), [`AutoStage[]`](Home-stages#autostage)
 
-### [`PVP`]()
+### [`PVP`](PVP)
 
 Properties: `default-state` - Boolean, `stand-still` - Integer, `cooldown` - Integer  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
 
-### [`Bottle`]()
+### [`Bottle`](Bottle)
 
 Properties: `maxBottle` - Integer, `maxBottleLevels` - Integer, `minBottle` - Integer, `minBottleLevels` - Integer, `cooldown` - Integer  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
 
-### [`AFK`]()
+### [`AFK`](AFK)
 Controls how long the player has to be AFK for that to show up
 
 Properties: `time` - Integer  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
 
-### [`NoMobGrief`]()
+### [`NoMobGrief`](NoMobGrief)
 Controls which mob griefings are disabled
 
 Properties: `whither` - Boolean, `ghast` - Boolean, `creeper` - Boolean, `enderman` - Boolean  
-Child tags: [`Locale[]`]()
+Child tags: [`Locale[]`](Localization)
