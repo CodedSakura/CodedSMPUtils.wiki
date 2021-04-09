@@ -14,7 +14,7 @@ Here you can find info on commands and configuration of the FabricSMPUtils mod.
   * [PVP]()
   * [Bottle]()
   * [AFK]()
-* [Configuration]()
+* [Configuration](/Configuration)
   * [Teleportation]()
     * [TPA]()
     * [RTP]()
@@ -28,6 +28,7 @@ Here you can find info on commands and configuration of the FabricSMPUtils mod.
   * [AFK]()
   * [NoMobGrief]()
   * [Localization]()
+  * [Expressions]()
 
 ## About
 The FabricSMPUtils mod provides a set of player utilities for survival multiplayer.
