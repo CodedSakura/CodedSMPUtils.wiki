@@ -14,7 +14,7 @@ Here you can find info on commands and configuration of the FabricSMPUtils mod.
   * [PVP]()
   * [Bottle]()
   * [AFK]()
-* [Configuration](/Configuration)
+* [Configuration](Configuration)
   * [Teleportation]()
     * [TPA]()
     * [RTP]()
