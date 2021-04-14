@@ -37,11 +37,12 @@ If a type here is prefixed with `R` (i.e. RInteger, RString) that means it's req
 If a tag is postfixed with `[]`, that means that multiple of that tag can be used.
 
 ## Tags
-These are just short descriptions of the tags, for more info click the tag name
+These are just short summaries of the tags, for more info click the tag name
 
-### `FabricSMPUtils`
-This is the base tag, it has no properties
+### [`FabricSMPUtils`](Base-tag)
+The base tag
 
+Properties: `disable-cdtf` - String, `locale` - String  
 Child tags: [`Teleportation`](Teleportation), [`PVP`](PVP), [`Bottle`](Bottle), [`AFK`](AFK), [`NoMobGrief`](NoMobGrief)
 
 ### [`Locale`](Localization)
@@ -55,15 +56,15 @@ Houses all teleportation related config
 If all sub-tags disabled, it doesn't do anything
 
 Properties: `boss-bar` - String, `action-bar` - Boolean, `global-cooldown` - Boolean, `allow-back` - Boolean  
-Child tags: [`Locale[]`](Localization), [`TPA`](TPA), [`RTP`](RTP), [`Spawn`](Spawn), [`Back`](Back), [`Homes`](Homes)
+Child tags: [`Locale[]`](Localization), [`TPA`](TPA), [`RTP`](RTP), [`Spawn`](Spawn), [`Warps`](Warps), [`Back`](Back), [`Homes`](Homes)
 
 ### [`TPA`](TPA)
 
 Properties: `timeout` - Integer, `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
 Child tags: [`Locale[]`](Localization)
 
-### [`RTP`](RTP), [`Spawn`]()Spawn
-Both structures have the same properties & possible child tags
+### [`RTP`](RTP), [`Spawn`](Spawn), [`Warps`](Warps)
+All structures have the same properties & possible child tags
 
 Properties: `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
 Child tags: [`Locale[]`](Localization)
@@ -78,6 +79,29 @@ The most complex config entry, more info on stages [here](Home-stages)
 
 Properties: `stand-still` - Integer, `cooldown` - Integer, `boss-bar` - String, `action-bar` - Boolean, `allow-back` - Boolean  
 Child tags: [`Locale[]`](Localization), [`Stage[]`](Home-stages#stage), [`AutoStage[]`](Home-stages#autostage)
+
+### [`Stage`](Home-stages#stage)
+
+Properties: `toGet` - Integer  
+Child tags: [`Item[]`](Requirement#item), [`Experience`](Requirement#experience), [`Advancement`](Requirement#advancement)
+
+### [`AutoStage`](Home-stages#autostage)
+
+Properties: `startingWith` - Integer  
+Child tags: [`Item[]`](Requirement#item), [`Experience`](Requirement#experience), [`Advancement`](Requirement#advancement)
+
+### [`Item`](Requirement#item)
+
+Properties: `count` - RIntegerExpression, `consume` - RBooleanExpression
+Text node - RString
+
+### [`Experience`](Requirement#experience)
+
+Properties: `levels` - IntegerExpression, `points` - IntegerExpression, `consume` - RBooleanExpression
+
+### [`Advancement`](Requirement#advancement)
+
+Text node - RString
 
 ### [`PVP`](PVP)
 
