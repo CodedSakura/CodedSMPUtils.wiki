@@ -1,5 +1,5 @@
 # Configuration
-The configuration file is auto-generated after first startup and is located in the config folder as `FabricSMPUtils.xml`.
+The configuration file is auto-generated after first startup and is located in the config folder as `CodedSMPUtils.xml`.
 
 The file is an XML file, and it's easier to comprehend in a syntax highlighted text editor, such as [Sublime Text 3](https://www.sublimetext.com/3),
 [VS Code](https://code.visualstudio.com/) or [Notepad++](https://notepad-plus-plus.org/).
@@ -39,7 +39,7 @@ If a tag is postfixed with `[]`, that means that multiple of that tag can be use
 ## Tags
 These are just short summaries of the tags, for more info click the tag name
 
-### [`FabricSMPUtils`](Base-tag)
+### [`CodedSMPUtils`](Base-tag)
 The base tag
 
 Properties: `disable-cdtf` - String, `locale` - String  
